@@ -80,4 +80,5 @@ this may take some time on the Rpi  (5-10min)
 # Hardware - wiring
 - info IMU interconnect
 https://github.com/niru-5/imusensor
+
 `WIP`
